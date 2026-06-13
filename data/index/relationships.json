@@ -1,0 +1,398 @@
+[
+  {
+    "rel_id": "c6c6662a-6aff-4fa7-8a74-c72153a3a300",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "4ca7f514-1e99-4e11-b9c4-c9146dc075fe",
+    "relation_type": "FOUNDED",
+    "description": "Sam Altman co-founded OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "e6a8a18f-1305-4eca-8efe-bd494d5b1ddc",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "1f1933e0-99f0-48b5-be5a-65ee21323094",
+    "relation_type": "FOUNDED",
+    "description": "Greg Brockman co-founded OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "96d83e03-51f9-4046-8ab5-c1977b31f3ed",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83",
+    "relation_type": "FOUNDED",
+    "description": "Ilya Sutskever co-founded OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "f3bfe04a-1c3a-4e01-b5e5-fefe2168e377",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "b3cb50b6-ac8f-40e0-8bbf-fc325e51b6fd",
+    "relation_type": "FOUNDED",
+    "description": "Wojciech Zaremba co-founded OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "e0b52133-589d-4026-88ed-24077ab38ac3",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "095c0bc8-6759-4015-88ab-8faa113ebfcb",
+    "relation_type": "FOUNDED",
+    "description": "Elon Musk co-founded OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "a72a2361-7679-4d54-b81c-8412140261ab",
+    "source_entity_id": "a4764410-d72d-407f-8835-a9c15df3f995",
+    "target_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "relation_type": "INVESTED",
+    "description": "Microsoft invested in OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "70006a56-3998-4461-a6cc-aa339c67febc",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "214ccd77-6991-44fe-9345-e4e76afb2172",
+    "relation_type": "HEADQUARTERED_IN",
+    "description": "OpenAI is headquartered in San Francisco.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "1d50e8b4-ea50-4c01-b3ff-90628e27a29e",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "0f5e12b7-26ce-4b71-acd1-56f09c5d51f6",
+    "relation_type": "LOCATED_IN",
+    "description": "OpenAI is located in California.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "939957c7-553f-48f0-93ea-b010e95880a5",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "0a0b2dc0-8686-40f4-844b-bcbab6726be6",
+    "relation_type": "DEVELOPED",
+    "description": "OpenAI developed the GPT series.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "2e39cb19-f905-47f9-8684-d18b19d1b211",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "d4d3598c-b5c4-4abb-a7d0-d2f53759f0a0",
+    "relation_type": "RELEASED",
+    "description": "OpenAI released GPT-4.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "ff6966fb-66a0-4f00-8849-b1abb773af09",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "5a73f327-6c34-49b1-8fbe-6ed0ad2b6123",
+    "relation_type": "DEVELOPED",
+    "description": "OpenAI developed ChatGPT.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "9f4098eb-6d70-4419-b4d9-bc754331f5b2",
+    "source_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "target_entity_id": "841ef158-bf1c-41de-9f90-754241aa807a",
+    "relation_type": "DEVELOPED",
+    "description": "OpenAI developed DALL-E.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "de260dda-5ac6-4350-9675-a64e9b0037c5",
+    "source_entity_id": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83",
+    "target_entity_id": "d30b6b24-f897-4561-af8c-95b46c2befa0",
+    "relation_type": "FOUNDED",
+    "description": "Ilya Sutskever founded Safe Superintelligence Inc.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "48cdf1d5-0a7d-4a40-8dc9-a7e6d4cacf52",
+    "source_entity_id": "4ca7f514-1e99-4e11-b9c4-c9146dc075fe",
+    "target_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "relation_type": "SERVES_AS_CEO",
+    "description": "Sam Altman serves as CEO of OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "19555c5b-42c9-427f-b171-efe683557ffa",
+    "source_entity_id": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83",
+    "target_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "relation_type": "SERVED_AS_CHIEF_SCIENTIST",
+    "description": "Ilya Sutskever served as Chief Scientist of OpenAI.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00001"
+    ]
+  },
+  {
+    "rel_id": "ab0b9e70-4ad2-41bb-9734-724c46f8dcce",
+    "source_entity_id": "d58c34a5-bc79-4d61-866b-bae8506396ae",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "FOUNDED",
+    "description": "Dario Amodei co-founded Anthropic in 2021.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "23b0a923-eab4-4d37-a352-b13933912252",
+    "source_entity_id": "40cd755e-8d70-46fd-a725-54c52cac5646",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "FOUNDED",
+    "description": "Daniela Amodei co-founded Anthropic in 2021.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "b827ed0f-1b11-45c0-b66d-e517ec6f6a74",
+    "source_entity_id": "9deebe3f-1cfb-42a7-9fb5-f6f10a86033c",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "CO-FOUNDED",
+    "description": "Tom Brown is a co-founder of Anthropic.",
+    "weight": 0.8,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "2f4d0548-9f2a-4992-989f-6f25a90fc837",
+    "source_entity_id": "09a325ce-356c-4819-a29d-b3f76cd325dc",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "CO-FOUNDED",
+    "description": "Chris Olah is a co-founder of Anthropic.",
+    "weight": 0.8,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "0904e0a2-532f-4826-9a87-577b2d1dc3ad",
+    "source_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "target_entity_id": "214ccd77-6991-44fe-9345-e4e76afb2172",
+    "relation_type": "HEADQUARTERED_IN",
+    "description": "Anthropic is headquartered in San Francisco.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "22d58633-9789-45ef-bea4-8fcaa667f7e1",
+    "source_entity_id": "d58c34a5-bc79-4d61-866b-bae8506396ae",
+    "target_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "relation_type": "PREVIOUSLY_WORKED_AT",
+    "description": "Dario Amodei previously worked at OpenAI as VP of Research.",
+    "weight": 0.8,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "995423ff-fe45-4402-b77a-574671e5f87a",
+    "source_entity_id": "40cd755e-8d70-46fd-a725-54c52cac5646",
+    "target_entity_id": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+    "relation_type": "PREVIOUSLY_WORKED_AT",
+    "description": "Daniela Amodei previously worked at OpenAI.",
+    "weight": 0.8,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "78f268a2-34f1-4435-868e-38b1904ec8d5",
+    "source_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "target_entity_id": "70160a92-0b5f-4412-8789-d082e0a26844",
+    "relation_type": "DEVELOPED",
+    "description": "Anthropic developed the Claude AI assistant.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "f218a86a-4d12-4655-ae3d-4bba74637956",
+    "source_entity_id": "70160a92-0b5f-4412-8789-d082e0a26844",
+    "target_entity_id": "3b9b3171-ed89-4ec5-b09d-05e7cb1acbd0",
+    "relation_type": "NAMED_AFTER",
+    "description": "The Claude AI assistant is named after Claude Shannon.",
+    "weight": 0.8,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "294b78fa-1106-477a-a67c-f99c7a8ccce1",
+    "source_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "target_entity_id": "a737a589-0abf-42ca-9495-9578c7f7ac05",
+    "relation_type": "UTILIZES",
+    "description": "Anthropic uses the Constitutional AI technique to train AI models.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "c651ca35-6fea-4fd3-b42b-058c5dd2d92d",
+    "source_entity_id": "c92cad96-306a-447d-9da8-905e4ca69936",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "INVESTED_IN",
+    "description": "Google has made substantial investments in Anthropic.",
+    "weight": 0.9,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "6aadf92e-a336-4be5-8276-498ddc96c682",
+    "source_entity_id": "c899a65d-4239-4143-95da-1111c98ceb49",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "INVESTED_IN",
+    "description": "Amazon has made a major investment in Anthropic.",
+    "weight": 0.9,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "b1d4de2b-6b17-4e84-a76c-9b4eea3dcc9d",
+    "source_entity_id": "8876137a-fd9e-4088-b2b4-d3701a271449",
+    "target_entity_id": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+    "relation_type": "PRIMARY_CLOUD_PROVIDER_FOR",
+    "description": "AWS is the primary cloud provider for Anthropic.",
+    "weight": 0.9,
+    "source_chunk_ids": [
+      "chunk-00002"
+    ]
+  },
+  {
+    "rel_id": "21ab4003-41a3-4113-bd60-6a59f4ed4bdf",
+    "source_entity_id": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+    "target_entity_id": "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc",
+    "relation_type": "FOUNDED_BY",
+    "description": "Demis Hassabis co-founded DeepMind in 2010.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "bce3ebe0-be7e-4a38-8623-4c8125fd9d01",
+    "source_entity_id": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+    "target_entity_id": "664b4e20-8a65-4e13-9585-c1a9a07d0346",
+    "relation_type": "FOUNDED_BY",
+    "description": "Shane Legg co-founded DeepMind in 2010.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "ab03a3a0-34af-4154-ae4d-433f9db3cfb0",
+    "source_entity_id": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+    "target_entity_id": "efe3f961-0f42-447d-97e1-8fe2920731bc",
+    "relation_type": "FOUNDED_BY",
+    "description": "Mustafa Suleyman co-founded DeepMind in 2010.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "4a8c5cfc-3b64-428c-b200-610630c951cc",
+    "source_entity_id": "c92cad96-306a-447d-9da8-905e4ca69936",
+    "target_entity_id": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+    "relation_type": "ACQUIRED",
+    "description": "Google acquired DeepMind in 2014.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "53c7e149-a899-4fa8-8e41-cb6f993e5517",
+    "source_entity_id": "244108c6-26af-4c9d-a67f-d19af20c971b",
+    "target_entity_id": "05ea79b7-df23-4299-9b79-748ae7b2d2b4",
+    "relation_type": "DEFEATED",
+    "description": "AlphaGo defeated world champion Go player Lee Sedol in a five-game match.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "521d7645-c1fa-4324-8379-337f067b24c4",
+    "source_entity_id": "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc",
+    "target_entity_id": "0c45b8bd-3614-431e-8f98-dc39690b3193",
+    "relation_type": "AWARDED_NOBEL_PRIZE_WITH",
+    "description": "Demis Hassabis and John Jumper were awarded the Nobel Prize in Chemistry in 2024 for their work on AlphaFold.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "9f21d7f9-8c29-4b44-a8bc-e5dfcd3e336b",
+    "source_entity_id": "efe3f961-0f42-447d-97e1-8fe2920731bc",
+    "target_entity_id": "49ecf59a-8185-42a5-9c35-4a6201873c60",
+    "relation_type": "CO-FOUNDED",
+    "description": "Mustafa Suleyman co-founded Inflection AI with Reid Hoffman.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  },
+  {
+    "rel_id": "8e6ee61e-7c9c-4913-b84a-fec0b4685cd0",
+    "source_entity_id": "260ce3c8-06dd-4229-b7d1-d3642fac6941",
+    "target_entity_id": "89fd4ac2-c698-42be-95cc-46391a49c5a0",
+    "relation_type": "LED_BY",
+    "description": "Jeff Dean led Google Brain before transitioning to a Chief Scientist role at Google.",
+    "weight": 1.0,
+    "source_chunk_ids": [
+      "chunk-00003"
+    ]
+  }
+]

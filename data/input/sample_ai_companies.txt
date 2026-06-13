@@ -1,0 +1,13 @@
+OpenAI and the GPT Revolution
+
+OpenAI was founded in December 2015 by Sam Altman, Greg Brockman, Ilya Sutskever, Wojciech Zaremba, and Elon Musk, among others. The company is headquartered in San Francisco, California. OpenAI's mission is to ensure that artificial general intelligence benefits all of humanity.
+
+In 2019, Microsoft made a $1 billion investment in OpenAI, forming a strategic partnership. Microsoft later made additional investments totaling approximately $13 billion, making it OpenAI's primary cloud and compute partner. OpenAI's models are deployed on Microsoft Azure.
+
+Sam Altman serves as CEO of OpenAI and has been instrumental in guiding the company's commercial direction. Ilya Sutskever, a co-founder, served as Chief Scientist before departing in 2024 to found Safe Superintelligence Inc.
+
+OpenAI developed the GPT series of language models. GPT-4 was released in March 2023 and became a landmark in AI capabilities. ChatGPT, built on GPT models, launched in November 2022 and reached 100 million users within two months, making it the fastest-growing consumer application in history.
+
+The DALL-E image generation model was also developed by OpenAI. DALL-E 3 is integrated into ChatGPT Plus, allowing users to generate images from text descriptions.
+
+OpenAI operates on a "capped profit" structure, with a non-profit board overseeing a for-profit arm. This structure caused controversy in November 2023 when the board briefly fired Sam Altman before reinstating him within five days following backlash from employees and investors.

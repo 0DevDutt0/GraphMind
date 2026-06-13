@@ -1,0 +1,242 @@
+[
+  {
+    "community_id": "comm-0001",
+    "level": 0,
+    "entity_ids": [
+      "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "a4764410-d72d-407f-8835-a9c15df3f995",
+      "d30b6b24-f897-4561-af8c-95b46c2befa0",
+      "4ca7f514-1e99-4e11-b9c4-c9146dc075fe",
+      "1f1933e0-99f0-48b5-be5a-65ee21323094",
+      "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83",
+      "b3cb50b6-ac8f-40e0-8bbf-fc325e51b6fd",
+      "095c0bc8-6759-4015-88ab-8faa113ebfcb",
+      "0f5e12b7-26ce-4b71-acd1-56f09c5d51f6",
+      "0a0b2dc0-8686-40f4-844b-bcbab6726be6",
+      "d4d3598c-b5c4-4abb-a7d0-d2f53759f0a0",
+      "5a73f327-6c34-49b1-8fbe-6ed0ad2b6123",
+      "841ef158-bf1c-41de-9f90-754241aa807a"
+    ],
+    "entity_names": [
+      "OpenAI",
+      "Microsoft",
+      "Safe Superintelligence Inc.",
+      "Sam Altman",
+      "Greg Brockman",
+      "Ilya Sutskever",
+      "Wojciech Zaremba",
+      "Elon Musk",
+      "California",
+      "GPT series",
+      "GPT-4",
+      "ChatGPT",
+      "DALL-E"
+    ]
+  },
+  {
+    "community_id": "comm-0002",
+    "level": 0,
+    "entity_ids": [
+      "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "c899a65d-4239-4143-95da-1111c98ceb49",
+      "8876137a-fd9e-4088-b2b4-d3701a271449",
+      "d58c34a5-bc79-4d61-866b-bae8506396ae",
+      "40cd755e-8d70-46fd-a725-54c52cac5646",
+      "9deebe3f-1cfb-42a7-9fb5-f6f10a86033c",
+      "09a325ce-356c-4819-a29d-b3f76cd325dc",
+      "3b9b3171-ed89-4ec5-b09d-05e7cb1acbd0",
+      "214ccd77-6991-44fe-9345-e4e76afb2172",
+      "70160a92-0b5f-4412-8789-d082e0a26844",
+      "a737a589-0abf-42ca-9495-9578c7f7ac05"
+    ],
+    "entity_names": [
+      "Anthropic",
+      "Amazon",
+      "AWS",
+      "Dario Amodei",
+      "Daniela Amodei",
+      "Tom Brown",
+      "Chris Olah",
+      "Claude Shannon",
+      "San Francisco",
+      "Claude",
+      "Constitutional AI"
+    ]
+  },
+  {
+    "community_id": "comm-0003",
+    "level": 0,
+    "entity_ids": [
+      "c92cad96-306a-447d-9da8-905e4ca69936",
+      "edf7ee10-df0c-4d75-b28f-99797521ff09",
+      "49ecf59a-8185-42a5-9c35-4a6201873c60",
+      "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc",
+      "664b4e20-8a65-4e13-9585-c1a9a07d0346",
+      "efe3f961-0f42-447d-97e1-8fe2920731bc",
+      "0c45b8bd-3614-431e-8f98-dc39690b3193"
+    ],
+    "entity_names": [
+      "Google",
+      "DeepMind",
+      "Inflection AI",
+      "Demis Hassabis",
+      "Shane Legg",
+      "Mustafa Suleyman",
+      "John Jumper"
+    ]
+  },
+  {
+    "community_id": "comm-0004",
+    "level": 0,
+    "entity_ids": [
+      "89fd4ac2-c698-42be-95cc-46391a49c5a0",
+      "260ce3c8-06dd-4229-b7d1-d3642fac6941"
+    ],
+    "entity_names": [
+      "Jeff Dean",
+      "Google Brain"
+    ]
+  },
+  {
+    "community_id": "comm-0005",
+    "level": 0,
+    "entity_ids": [
+      "8226009e-cb90-4b09-aad9-3718f72ca04b"
+    ],
+    "entity_names": [
+      "Sam McCandlish"
+    ]
+  },
+  {
+    "community_id": "comm-0006",
+    "level": 0,
+    "entity_ids": [
+      "eb69815e-90b9-4a0d-b4d6-99ddc356225e"
+    ],
+    "entity_names": [
+      "Jack Clark"
+    ]
+  },
+  {
+    "community_id": "comm-0007",
+    "level": 0,
+    "entity_ids": [
+      "2f647d01-8dbd-4e22-91c0-d63b876ae945"
+    ],
+    "entity_names": [
+      "Jared Kaplan"
+    ]
+  },
+  {
+    "community_id": "comm-0008",
+    "level": 0,
+    "entity_ids": [
+      "05ea79b7-df23-4299-9b79-748ae7b2d2b4",
+      "244108c6-26af-4c9d-a67f-d19af20c971b"
+    ],
+    "entity_names": [
+      "Lee Sedol",
+      "AlphaGo"
+    ]
+  },
+  {
+    "community_id": "comm-0009",
+    "level": 0,
+    "entity_ids": [
+      "1dcfafd9-ec1c-4456-8b5d-2dd650bc9cd7"
+    ],
+    "entity_names": [
+      "Reid Hoffman"
+    ]
+  },
+  {
+    "community_id": "comm-0010",
+    "level": 0,
+    "entity_ids": [
+      "4e7459fe-6b42-4d5b-b97a-c3647863e384"
+    ],
+    "entity_names": [
+      "London"
+    ]
+  },
+  {
+    "community_id": "comm-0011",
+    "level": 0,
+    "entity_ids": [
+      "87c4f002-c943-4560-9e06-cfeba6b2acb5"
+    ],
+    "entity_names": [
+      "Cambridge"
+    ]
+  },
+  {
+    "community_id": "comm-0012",
+    "level": 0,
+    "entity_ids": [
+      "193ca4cb-72fd-4a2a-8a50-1fd1b8d61a8d"
+    ],
+    "entity_names": [
+      "University College London"
+    ]
+  },
+  {
+    "community_id": "comm-0013",
+    "level": 0,
+    "entity_ids": [
+      "f3911741-ee56-430d-bccf-22d68ca4e17f"
+    ],
+    "entity_names": [
+      "DALL-E 3"
+    ]
+  },
+  {
+    "community_id": "comm-0014",
+    "level": 0,
+    "entity_ids": [
+      "49582a02-be7d-404f-8ad1-860168247c09"
+    ],
+    "entity_names": [
+      "AlphaZero"
+    ]
+  },
+  {
+    "community_id": "comm-0015",
+    "level": 0,
+    "entity_ids": [
+      "13374c84-2445-4bcd-b2c7-329e2ec8a649"
+    ],
+    "entity_names": [
+      "AlphaFold"
+    ]
+  },
+  {
+    "community_id": "comm-0016",
+    "level": 0,
+    "entity_ids": [
+      "d3046585-75f2-4f12-8e09-841c65c94e6e"
+    ],
+    "entity_names": [
+      "Gemini"
+    ]
+  },
+  {
+    "community_id": "comm-0017",
+    "level": 0,
+    "entity_ids": [
+      "86ee8595-e5e2-457d-bb4b-f42b0fa60c8a"
+    ],
+    "entity_names": [
+      "Artificial general intelligence"
+    ]
+  },
+  {
+    "community_id": "comm-0018",
+    "level": 0,
+    "entity_ids": [
+      "3b931fa0-433d-4c47-b180-60c6223bf096"
+    ],
+    "entity_names": [
+      "Nobel Prize in Chemistry"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+anthropic>=0.92.0
+openai>=1.57.0
+networkx>=3.4
+python-igraph>=0.11
+leidenalg>=0.10
+sentence-transformers>=3.3
+torch>=2.4
+rapidfuzz>=3.10
+pypdf>=5.0
+python-dotenv>=1.0

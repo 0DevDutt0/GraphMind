@@ -1,0 +1,535 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "OpenAI",
+      "entity_type": "ORGANIZATION",
+      "description": "OpenAI is a company that conducts AI research and has several former researchers who co-founded Anthropic.",
+      "id": "1820cf27-3865-4063-b5e2-184c76d5d2c3"
+    },
+    {
+      "name": "Microsoft",
+      "entity_type": "ORGANIZATION",
+      "description": "Microsoft is a technology company that has invested in OpenAI and partnered with them.",
+      "id": "a4764410-d72d-407f-8835-a9c15df3f995"
+    },
+    {
+      "name": "Safe Superintelligence Inc.",
+      "entity_type": "ORGANIZATION",
+      "description": "Safe Superintelligence Inc. is a company founded by Ilya Sutskever.",
+      "id": "d30b6b24-f897-4561-af8c-95b46c2befa0"
+    },
+    {
+      "name": "Anthropic",
+      "entity_type": "ORGANIZATION",
+      "description": "Anthropic is a company that focuses on AI safety research and develops AI assistants designed with safety as a primary concern.",
+      "id": "d8cfeea1-f2b2-42db-9e49-b36e55733262"
+    },
+    {
+      "name": "Google",
+      "entity_type": "ORGANIZATION",
+      "description": "Google is a company that acquired DeepMind in 2014 and has since merged it with Google Brain to form Google DeepMind.",
+      "id": "c92cad96-306a-447d-9da8-905e4ca69936"
+    },
+    {
+      "name": "Amazon",
+      "entity_type": "ORGANIZATION",
+      "description": "Amazon is a company that has made a major investment in Anthropic and provides cloud services through AWS.",
+      "id": "c899a65d-4239-4143-95da-1111c98ceb49"
+    },
+    {
+      "name": "AWS",
+      "entity_type": "ORGANIZATION",
+      "description": "AWS is the primary cloud provider for Anthropic.",
+      "id": "8876137a-fd9e-4088-b2b4-d3701a271449"
+    },
+    {
+      "name": "DeepMind",
+      "entity_type": "ORGANIZATION",
+      "description": "DeepMind is a company that focuses on building general-purpose AI systems by combining neuroscience and machine learning.",
+      "id": "edf7ee10-df0c-4d75-b28f-99797521ff09"
+    },
+    {
+      "name": "Inflection AI",
+      "entity_type": "ORGANIZATION",
+      "description": "Inflection AI is a company co-founded by Mustafa Suleyman and Reid Hoffman.",
+      "id": "49ecf59a-8185-42a5-9c35-4a6201873c60"
+    },
+    {
+      "name": "Google Brain",
+      "entity_type": "ORGANIZATION",
+      "description": "Google Brain is a research organization that merged with DeepMind to form Google DeepMind.",
+      "id": "260ce3c8-06dd-4229-b7d1-d3642fac6941"
+    },
+    {
+      "name": "Sam Altman",
+      "entity_type": "PERSON",
+      "description": "Sam Altman serves as CEO of OpenAI and guides the company's commercial direction.",
+      "id": "4ca7f514-1e99-4e11-b9c4-c9146dc075fe"
+    },
+    {
+      "name": "Greg Brockman",
+      "entity_type": "PERSON",
+      "description": "Greg Brockman is a co-founder of OpenAI.",
+      "id": "1f1933e0-99f0-48b5-be5a-65ee21323094"
+    },
+    {
+      "name": "Ilya Sutskever",
+      "entity_type": "PERSON",
+      "description": "Ilya Sutskever is a co-founder of OpenAI and served as Chief Scientist before founding Safe Superintelligence Inc.",
+      "id": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83"
+    },
+    {
+      "name": "Wojciech Zaremba",
+      "entity_type": "PERSON",
+      "description": "Wojciech Zaremba is a co-founder of OpenAI.",
+      "id": "b3cb50b6-ac8f-40e0-8bbf-fc325e51b6fd"
+    },
+    {
+      "name": "Elon Musk",
+      "entity_type": "PERSON",
+      "description": "Elon Musk is a co-founder of OpenAI.",
+      "id": "095c0bc8-6759-4015-88ab-8faa113ebfcb"
+    },
+    {
+      "name": "Dario Amodei",
+      "entity_type": "PERSON",
+      "description": "Dario Amodei is the CEO of Anthropic and previously worked at OpenAI as VP of Research.",
+      "id": "d58c34a5-bc79-4d61-866b-bae8506396ae"
+    },
+    {
+      "name": "Daniela Amodei",
+      "entity_type": "PERSON",
+      "description": "Daniela Amodei is the President of Anthropic and previously worked at OpenAI.",
+      "id": "40cd755e-8d70-46fd-a725-54c52cac5646"
+    },
+    {
+      "name": "Tom Brown",
+      "entity_type": "PERSON",
+      "description": "Tom Brown is a former OpenAI researcher and co-founder of Anthropic.",
+      "id": "9deebe3f-1cfb-42a7-9fb5-f6f10a86033c"
+    },
+    {
+      "name": "Chris Olah",
+      "entity_type": "PERSON",
+      "description": "Chris Olah is a former OpenAI researcher and leads mechanistic interpretability research at Anthropic.",
+      "id": "09a325ce-356c-4819-a29d-b3f76cd325dc"
+    },
+    {
+      "name": "Sam McCandlish",
+      "entity_type": "PERSON",
+      "description": "Sam McCandlish is a former OpenAI researcher and co-founder of Anthropic.",
+      "id": "8226009e-cb90-4b09-aad9-3718f72ca04b"
+    },
+    {
+      "name": "Jack Clark",
+      "entity_type": "PERSON",
+      "description": "Jack Clark is a former OpenAI researcher and co-founder of Anthropic.",
+      "id": "eb69815e-90b9-4a0d-b4d6-99ddc356225e"
+    },
+    {
+      "name": "Jared Kaplan",
+      "entity_type": "PERSON",
+      "description": "Jared Kaplan is a former OpenAI researcher and co-founder of Anthropic.",
+      "id": "2f647d01-8dbd-4e22-91c0-d63b876ae945"
+    },
+    {
+      "name": "Claude Shannon",
+      "entity_type": "PERSON",
+      "description": "Claude Shannon is the father of information theory and the namesake of Anthropic's Claude AI assistant.",
+      "id": "3b9b3171-ed89-4ec5-b09d-05e7cb1acbd0"
+    },
+    {
+      "name": "Demis Hassabis",
+      "entity_type": "PERSON",
+      "description": "Demis Hassabis is a chess prodigy, neuroscientist, and AI researcher who serves as CEO of Google DeepMind.",
+      "id": "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc"
+    },
+    {
+      "name": "Shane Legg",
+      "entity_type": "PERSON",
+      "description": "Shane Legg is a co-founder of DeepMind.",
+      "id": "664b4e20-8a65-4e13-9585-c1a9a07d0346"
+    },
+    {
+      "name": "Mustafa Suleyman",
+      "entity_type": "PERSON",
+      "description": "Mustafa Suleyman is a co-founder of DeepMind who later co-founded Inflection AI and led Microsoft AI.",
+      "id": "efe3f961-0f42-447d-97e1-8fe2920731bc"
+    },
+    {
+      "name": "Lee Sedol",
+      "entity_type": "PERSON",
+      "description": "Lee Sedol is a world champion Go player who was defeated by AlphaGo in a five-game match.",
+      "id": "05ea79b7-df23-4299-9b79-748ae7b2d2b4"
+    },
+    {
+      "name": "John Jumper",
+      "entity_type": "PERSON",
+      "description": "John Jumper is a researcher who, along with Demis Hassabis, was awarded the Nobel Prize in Chemistry in 2024 for his work on AlphaFold.",
+      "id": "0c45b8bd-3614-431e-8f98-dc39690b3193"
+    },
+    {
+      "name": "Jeff Dean",
+      "entity_type": "PERSON",
+      "description": "Jeff Dean is a leader who transitioned to a Chief Scientist role at Google after the merger of DeepMind and Google Brain.",
+      "id": "89fd4ac2-c698-42be-95cc-46391a49c5a0"
+    },
+    {
+      "name": "Reid Hoffman",
+      "entity_type": "PERSON",
+      "description": "Reid Hoffman is a co-founder of Inflection AI.",
+      "id": "1dcfafd9-ec1c-4456-8b5d-2dd650bc9cd7"
+    },
+    {
+      "name": "San Francisco",
+      "entity_type": "LOCATION",
+      "description": "San Francisco is the headquarters location of Anthropic.",
+      "id": "214ccd77-6991-44fe-9345-e4e76afb2172"
+    },
+    {
+      "name": "California",
+      "entity_type": "LOCATION",
+      "description": "California is the state where OpenAI's headquarters is located.",
+      "id": "0f5e12b7-26ce-4b71-acd1-56f09c5d51f6"
+    },
+    {
+      "name": "London",
+      "entity_type": "LOCATION",
+      "description": "London is the city where DeepMind was founded in 2010.",
+      "id": "4e7459fe-6b42-4d5b-b97a-c3647863e384"
+    },
+    {
+      "name": "Cambridge",
+      "entity_type": "LOCATION",
+      "description": "Cambridge is the university where Demis Hassabis studied.",
+      "id": "87c4f002-c943-4560-9e06-cfeba6b2acb5"
+    },
+    {
+      "name": "University College London",
+      "entity_type": "LOCATION",
+      "description": "University College London is the institution where Demis Hassabis completed his PhD in cognitive neuroscience.",
+      "id": "193ca4cb-72fd-4a2a-8a50-1fd1b8d61a8d"
+    },
+    {
+      "name": "GPT series",
+      "entity_type": "PRODUCT",
+      "description": "The GPT series is a line of language models developed by OpenAI.",
+      "id": "0a0b2dc0-8686-40f4-844b-bcbab6726be6"
+    },
+    {
+      "name": "GPT-4",
+      "entity_type": "PRODUCT",
+      "description": "GPT-4 is an AI model that Claude 3 Opus has surpassed on several tasks.",
+      "id": "d4d3598c-b5c4-4abb-a7d0-d2f53759f0a0"
+    },
+    {
+      "name": "ChatGPT",
+      "entity_type": "PRODUCT",
+      "description": "ChatGPT is a consumer application built on GPT models and developed by OpenAI.",
+      "id": "5a73f327-6c34-49b1-8fbe-6ed0ad2b6123"
+    },
+    {
+      "name": "DALL-E",
+      "entity_type": "PRODUCT",
+      "description": "DALL-E is an image generation model developed by OpenAI.",
+      "id": "841ef158-bf1c-41de-9f90-754241aa807a"
+    },
+    {
+      "name": "DALL-E 3",
+      "entity_type": "PRODUCT",
+      "description": "DALL-E 3 is an image generation model integrated into ChatGPT Plus.",
+      "id": "f3911741-ee56-430d-bccf-22d68ca4e17f"
+    },
+    {
+      "name": "Claude",
+      "entity_type": "PRODUCT",
+      "description": "Claude is a family of AI assistants developed by Anthropic, designed with safety as a primary concern.",
+      "id": "70160a92-0b5f-4412-8789-d082e0a26844"
+    },
+    {
+      "name": "AlphaGo",
+      "entity_type": "PRODUCT",
+      "description": "AlphaGo is a program developed by DeepMind that defeated world champion Go player Lee Sedol in a five-game match.",
+      "id": "244108c6-26af-4c9d-a67f-d19af20c971b"
+    },
+    {
+      "name": "AlphaZero",
+      "entity_type": "PRODUCT",
+      "description": "AlphaZero is a successor system to AlphaGo that mastered Go, chess, and shogi from scratch through self-play.",
+      "id": "49582a02-be7d-404f-8ad1-860168247c09"
+    },
+    {
+      "name": "AlphaFold",
+      "entity_type": "PRODUCT",
+      "description": "AlphaFold is a system developed by DeepMind that solved the protein folding problem by predicting the 3D structure of proteins from their amino acid sequences.",
+      "id": "13374c84-2445-4bcd-b2c7-329e2ec8a649"
+    },
+    {
+      "name": "Gemini",
+      "entity_type": "PRODUCT",
+      "description": "Gemini is a family of multimodal AI models developed by Google DeepMind that can natively understand text, images, audio, and video.",
+      "id": "d3046585-75f2-4f12-8e09-841c65c94e6e"
+    },
+    {
+      "name": "Artificial general intelligence",
+      "entity_type": "CONCEPT",
+      "description": "Artificial general intelligence is a concept that OpenAI aims to develop to benefit humanity.",
+      "id": "86ee8595-e5e2-457d-bb4b-f42b0fa60c8a"
+    },
+    {
+      "name": "Constitutional AI",
+      "entity_type": "CONCEPT",
+      "description": "Constitutional AI is a technique used by Anthropic to train AI models to be helpful, harmless, and honest.",
+      "id": "a737a589-0abf-42ca-9495-9578c7f7ac05"
+    },
+    {
+      "name": "Nobel Prize in Chemistry",
+      "entity_type": "EVENT",
+      "description": "The Nobel Prize in Chemistry is an award that was given to John Jumper and Demis Hassabis in 2024 for their work on AlphaFold.",
+      "id": "3b931fa0-433d-4c47-b180-60c6223bf096"
+    }
+  ],
+  "edges": [
+    {
+      "relation_type": "FOUNDED",
+      "description": "Sam Altman co-founded OpenAI.",
+      "weight": 2.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "4ca7f514-1e99-4e11-b9c4-c9146dc075fe"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Greg Brockman co-founded OpenAI.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "1f1933e0-99f0-48b5-be5a-65ee21323094"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Ilya Sutskever co-founded OpenAI.",
+      "weight": 2.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Wojciech Zaremba co-founded OpenAI.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "b3cb50b6-ac8f-40e0-8bbf-fc325e51b6fd"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Elon Musk co-founded OpenAI.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "095c0bc8-6759-4015-88ab-8faa113ebfcb"
+    },
+    {
+      "relation_type": "INVESTED",
+      "description": "Microsoft invested in OpenAI.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "a4764410-d72d-407f-8835-a9c15df3f995"
+    },
+    {
+      "relation_type": "HEADQUARTERED_IN",
+      "description": "OpenAI is headquartered in San Francisco.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "214ccd77-6991-44fe-9345-e4e76afb2172"
+    },
+    {
+      "relation_type": "LOCATED_IN",
+      "description": "OpenAI is located in California.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "0f5e12b7-26ce-4b71-acd1-56f09c5d51f6"
+    },
+    {
+      "relation_type": "DEVELOPED",
+      "description": "OpenAI developed the GPT series.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "0a0b2dc0-8686-40f4-844b-bcbab6726be6"
+    },
+    {
+      "relation_type": "RELEASED",
+      "description": "OpenAI released GPT-4.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "d4d3598c-b5c4-4abb-a7d0-d2f53759f0a0"
+    },
+    {
+      "relation_type": "DEVELOPED",
+      "description": "OpenAI developed ChatGPT.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "5a73f327-6c34-49b1-8fbe-6ed0ad2b6123"
+    },
+    {
+      "relation_type": "DEVELOPED",
+      "description": "OpenAI developed DALL-E.",
+      "weight": 1.0,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "841ef158-bf1c-41de-9f90-754241aa807a"
+    },
+    {
+      "relation_type": "PREVIOUSLY_WORKED_AT",
+      "description": "Dario Amodei previously worked at OpenAI as VP of Research.",
+      "weight": 0.8,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "d58c34a5-bc79-4d61-866b-bae8506396ae"
+    },
+    {
+      "relation_type": "PREVIOUSLY_WORKED_AT",
+      "description": "Daniela Amodei previously worked at OpenAI.",
+      "weight": 0.8,
+      "source": "1820cf27-3865-4063-b5e2-184c76d5d2c3",
+      "target": "40cd755e-8d70-46fd-a725-54c52cac5646"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Ilya Sutskever founded Safe Superintelligence Inc.",
+      "weight": 1.0,
+      "source": "d30b6b24-f897-4561-af8c-95b46c2befa0",
+      "target": "5876c2c6-2b7f-46b9-a2fa-0ad2e631eb83"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Dario Amodei co-founded Anthropic in 2021.",
+      "weight": 1.0,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "d58c34a5-bc79-4d61-866b-bae8506396ae"
+    },
+    {
+      "relation_type": "FOUNDED",
+      "description": "Daniela Amodei co-founded Anthropic in 2021.",
+      "weight": 1.0,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "40cd755e-8d70-46fd-a725-54c52cac5646"
+    },
+    {
+      "relation_type": "CO-FOUNDED",
+      "description": "Tom Brown is a co-founder of Anthropic.",
+      "weight": 0.8,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "9deebe3f-1cfb-42a7-9fb5-f6f10a86033c"
+    },
+    {
+      "relation_type": "CO-FOUNDED",
+      "description": "Chris Olah is a co-founder of Anthropic.",
+      "weight": 0.8,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "09a325ce-356c-4819-a29d-b3f76cd325dc"
+    },
+    {
+      "relation_type": "HEADQUARTERED_IN",
+      "description": "Anthropic is headquartered in San Francisco.",
+      "weight": 1.0,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "214ccd77-6991-44fe-9345-e4e76afb2172"
+    },
+    {
+      "relation_type": "DEVELOPED",
+      "description": "Anthropic developed the Claude AI assistant.",
+      "weight": 1.0,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "70160a92-0b5f-4412-8789-d082e0a26844"
+    },
+    {
+      "relation_type": "UTILIZES",
+      "description": "Anthropic uses the Constitutional AI technique to train AI models.",
+      "weight": 1.0,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "a737a589-0abf-42ca-9495-9578c7f7ac05"
+    },
+    {
+      "relation_type": "INVESTED_IN",
+      "description": "Google has made substantial investments in Anthropic.",
+      "weight": 0.9,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "c92cad96-306a-447d-9da8-905e4ca69936"
+    },
+    {
+      "relation_type": "INVESTED_IN",
+      "description": "Amazon has made a major investment in Anthropic.",
+      "weight": 0.9,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "c899a65d-4239-4143-95da-1111c98ceb49"
+    },
+    {
+      "relation_type": "PRIMARY_CLOUD_PROVIDER_FOR",
+      "description": "AWS is the primary cloud provider for Anthropic.",
+      "weight": 0.9,
+      "source": "d8cfeea1-f2b2-42db-9e49-b36e55733262",
+      "target": "8876137a-fd9e-4088-b2b4-d3701a271449"
+    },
+    {
+      "relation_type": "ACQUIRED",
+      "description": "Google acquired DeepMind in 2014.",
+      "weight": 1.0,
+      "source": "c92cad96-306a-447d-9da8-905e4ca69936",
+      "target": "edf7ee10-df0c-4d75-b28f-99797521ff09"
+    },
+    {
+      "relation_type": "FOUNDED_BY",
+      "description": "Demis Hassabis co-founded DeepMind in 2010.",
+      "weight": 1.0,
+      "source": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+      "target": "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc"
+    },
+    {
+      "relation_type": "FOUNDED_BY",
+      "description": "Shane Legg co-founded DeepMind in 2010.",
+      "weight": 1.0,
+      "source": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+      "target": "664b4e20-8a65-4e13-9585-c1a9a07d0346"
+    },
+    {
+      "relation_type": "FOUNDED_BY",
+      "description": "Mustafa Suleyman co-founded DeepMind in 2010.",
+      "weight": 1.0,
+      "source": "edf7ee10-df0c-4d75-b28f-99797521ff09",
+      "target": "efe3f961-0f42-447d-97e1-8fe2920731bc"
+    },
+    {
+      "relation_type": "CO-FOUNDED",
+      "description": "Mustafa Suleyman co-founded Inflection AI with Reid Hoffman.",
+      "weight": 1.0,
+      "source": "49ecf59a-8185-42a5-9c35-4a6201873c60",
+      "target": "efe3f961-0f42-447d-97e1-8fe2920731bc"
+    },
+    {
+      "relation_type": "LED_BY",
+      "description": "Jeff Dean led Google Brain before transitioning to a Chief Scientist role at Google.",
+      "weight": 1.0,
+      "source": "260ce3c8-06dd-4229-b7d1-d3642fac6941",
+      "target": "89fd4ac2-c698-42be-95cc-46391a49c5a0"
+    },
+    {
+      "relation_type": "NAMED_AFTER",
+      "description": "The Claude AI assistant is named after Claude Shannon.",
+      "weight": 0.8,
+      "source": "3b9b3171-ed89-4ec5-b09d-05e7cb1acbd0",
+      "target": "70160a92-0b5f-4412-8789-d082e0a26844"
+    },
+    {
+      "relation_type": "AWARDED_NOBEL_PRIZE_WITH",
+      "description": "Demis Hassabis and John Jumper were awarded the Nobel Prize in Chemistry in 2024 for their work on AlphaFold.",
+      "weight": 1.0,
+      "source": "0f96ab48-d40a-47bd-b8f3-904b7d15d1bc",
+      "target": "0c45b8bd-3614-431e-8f98-dc39690b3193"
+    },
+    {
+      "relation_type": "DEFEATED",
+      "description": "AlphaGo defeated world champion Go player Lee Sedol in a five-game match.",
+      "weight": 1.0,
+      "source": "05ea79b7-df23-4299-9b79-748ae7b2d2b4",
+      "target": "244108c6-26af-4c9d-a67f-d19af20c971b"
+    }
+  ]
+}

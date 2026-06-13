@@ -1,0 +1,15 @@
+DeepMind and Google's AI Research
+
+DeepMind was founded in London in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company focused on combining neuroscience and machine learning to build general-purpose AI systems. Google acquired DeepMind in 2014 for approximately $500 million.
+
+Demis Hassabis is a chess prodigy, neuroscientist, and AI researcher who serves as CEO of Google DeepMind. Before founding DeepMind, he studied at Cambridge and completed a PhD in cognitive neuroscience at University College London.
+
+DeepMind achieved global recognition in 2016 when its AlphaGo program defeated world champion Go player Lee Sedol in a five-game match. This was a landmark moment because Go was considered far more complex than chess. AlphaZero, a successor system, later mastered Go, chess, and shogi from scratch through self-play.
+
+AlphaFold, developed by DeepMind, solved the protein folding problem—predicting the 3D structure of proteins from their amino acid sequences. In 2022, DeepMind released structures for nearly all known proteins, representing a major breakthrough for biology and drug discovery. John Jumper and Demis Hassabis were awarded the Nobel Prize in Chemistry in 2024 for this work.
+
+In 2023, Google merged DeepMind with Google Brain to form Google DeepMind. Jeff Dean, who led Google Brain, transitioned to a Chief Scientist role at Google. Demis Hassabis leads the combined Google DeepMind organization.
+
+Google DeepMind developed the Gemini family of multimodal AI models, announced in December 2023. Gemini Ultra, Gemini Pro, and Gemini Nano represent different capability tiers. Gemini was designed to natively understand text, images, audio, and video.
+
+Mustafa Suleyman, a DeepMind co-founder, left Google to co-found Inflection AI with Reid Hoffman. Microsoft later hired Suleyman to lead Microsoft AI, with most of Inflection's team joining Microsoft.

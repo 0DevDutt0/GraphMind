@@ -1,0 +1,15 @@
+Anthropic and Constitutional AI
+
+Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei, along with several other former OpenAI researchers including Tom Brown, Chris Olah, Sam McCandlish, Jack Clark, and Jared Kaplan. The company is headquartered in San Francisco and focuses on AI safety research.
+
+Dario Amodei serves as CEO of Anthropic, while Daniela Amodei is President. The Amodei siblings previously worked at OpenAI, where Dario was VP of Research.
+
+Anthropic developed Claude, a family of AI assistants designed with safety as a primary concern. Claude is named after Claude Shannon, the father of information theory. Anthropic uses a technique called Constitutional AI (CAI) to train Claude to be helpful, harmless, and honest.
+
+Constitutional AI works by giving the AI a set of principles—a "constitution"—and having it critique and revise its own outputs to better align with those principles. This approach reduces harmful outputs without requiring extensive human feedback on every example.
+
+Google has made substantial investments in Anthropic, including a reported $300 million investment in early 2023 and a commitment of up to $300 million more. Amazon also announced a major investment of up to $4 billion in Anthropic in 2023, making AWS Anthropic's primary cloud provider.
+
+Anthropic released Claude 3 in March 2024, consisting of three models: Haiku, Sonnet, and Opus. Claude 3 Opus achieved top scores on many benchmarks, surpassing GPT-4 on several tasks. The Claude model family has continued to evolve with subsequent releases.
+
+Anthropic has published research on mechanistic interpretability, seeking to understand how neural networks represent and process information internally. Chris Olah leads much of this interpretability research at Anthropic.

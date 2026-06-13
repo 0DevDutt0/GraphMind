@@ -1,0 +1,38 @@
+[
+  {
+    "chunk_id": "chunk-00001",
+    "doc_id": "doc-0001",
+    "text": "OpenAI and the GPT Revolution\n\nOpenAI was founded in December 2015 by Sam Altman, Greg Brockman, Ilya Sutskever, Wojciech Zaremba, and Elon Musk, among others. The company is headquartered in San Francisco, California. OpenAI's mission is to ensure that artificial general intelligence benefits all of humanity.\n\nIn 2019, Microsoft made a $1 billion investment in OpenAI, forming a strategic partnership. Microsoft later made additional investments totaling approximately $13 billion, making it OpenAI's primary cloud and compute partner. OpenAI's models are deployed on Microsoft Azure.\n\nSam Altman serves as CEO of OpenAI and has been instrumental in guiding the company's commercial direction. Ilya Sutskever, a co-founder, served as Chief Scientist before departing in 2024 to found Safe Superintelligence Inc.\n\nOpenAI developed the GPT series of language models. GPT-4 was released in March 2023 and became a landmark in AI capabilities. ChatGPT, built on GPT models, launched in November 2022 and reached 100 million users within two months, making it the fastest-growing consumer application in history.\n\nThe DALL-E image generation model was also developed by OpenAI. DALL-E 3 is integrated into ChatGPT Plus, allowing users to generate images from text descriptions.\n\nOpenAI operates on a \"capped profit\" structure, with a non-profit board overseeing a for-profit arm. This structure caused controversy in November 2023 when the board briefly fired Sam Altman before reinstating him within five days following backlash from employees and investors.",
+    "start_char": 0,
+    "end_char": 1557,
+    "metadata": {
+      "filename": "sample_ai_companies.txt",
+      "suffix": ".txt",
+      "source": "data\\input\\sample_ai_companies.txt"
+    }
+  },
+  {
+    "chunk_id": "chunk-00002",
+    "doc_id": "doc-0002",
+    "text": "Anthropic and Constitutional AI\n\nAnthropic was founded in 2021 by Dario Amodei and Daniela Amodei, along with several other former OpenAI researchers including Tom Brown, Chris Olah, Sam McCandlish, Jack Clark, and Jared Kaplan. The company is headquartered in San Francisco and focuses on AI safety research.\n\nDario Amodei serves as CEO of Anthropic, while Daniela Amodei is President. The Amodei siblings previously worked at OpenAI, where Dario was VP of Research.\n\nAnthropic developed Claude, a family of AI assistants designed with safety as a primary concern. Claude is named after Claude Shannon, the father of information theory. Anthropic uses a technique called Constitutional AI (CAI) to train Claude to be helpful, harmless, and honest.\n\nConstitutional AI works by giving the AI a set of principles—a \"constitution\"—and having it critique and revise its own outputs to better align with those principles. This approach reduces harmful outputs without requiring extensive human feedback on every example.\n\nGoogle has made substantial investments in Anthropic, including a reported $300 million investment in early 2023 and a commitment of up to $300 million more. Amazon also announced a major investment of up to $4 billion in Anthropic in 2023, making AWS Anthropic's primary cloud provider.\n\nAnthropic released Claude 3 in March 2024, consisting of three models: Haiku, Sonnet, and Opus. Claude 3 Opus achieved top scores on many benchmarks, surpassing GPT-4 on several tasks. The Claude model family has continued to evolve with subsequent releases.\n\nAnthropic has published research on mechanistic interpretability, seeking to understand how neural networks represent and process information internally. Chris Olah leads much of this interpretability research at Anthropic.",
+    "start_char": 0,
+    "end_char": 1789,
+    "metadata": {
+      "filename": "sample_ai_research.txt",
+      "suffix": ".txt",
+      "source": "data\\input\\sample_ai_research.txt"
+    }
+  },
+  {
+    "chunk_id": "chunk-00003",
+    "doc_id": "doc-0003",
+    "text": "DeepMind and Google's AI Research\n\nDeepMind was founded in London in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company focused on combining neuroscience and machine learning to build general-purpose AI systems. Google acquired DeepMind in 2014 for approximately $500 million.\n\nDemis Hassabis is a chess prodigy, neuroscientist, and AI researcher who serves as CEO of Google DeepMind. Before founding DeepMind, he studied at Cambridge and completed a PhD in cognitive neuroscience at University College London.\n\nDeepMind achieved global recognition in 2016 when its AlphaGo program defeated world champion Go player Lee Sedol in a five-game match. This was a landmark moment because Go was considered far more complex than chess. AlphaZero, a successor system, later mastered Go, chess, and shogi from scratch through self-play.\n\nAlphaFold, developed by DeepMind, solved the protein folding problem—predicting the 3D structure of proteins from their amino acid sequences. In 2022, DeepMind released structures for nearly all known proteins, representing a major breakthrough for biology and drug discovery. John Jumper and Demis Hassabis were awarded the Nobel Prize in Chemistry in 2024 for this work.\n\nIn 2023, Google merged DeepMind with Google Brain to form Google DeepMind. Jeff Dean, who led Google Brain, transitioned to a Chief Scientist role at Google. Demis Hassabis leads the combined Google DeepMind organization.\n\nGoogle DeepMind developed the Gemini family of multimodal AI models, announced in December 2023. Gemini Ultra, Gemini Pro, and Gemini Nano represent different capability tiers. Gemini was designed to natively understand text, images, audio, and video.\n\nMustafa Suleyman, a DeepMind co-founder, left Google to co-found Inflection AI with Reid Hoffman. Microsoft later hired Suleyman to lead Microsoft AI, with most of Inflection's team joining Microsoft.",
+    "start_char": 0,
+    "end_char": 1899,
+    "metadata": {
+      "filename": "sample_deepmind.txt",
+      "suffix": ".txt",
+      "source": "data\\input\\sample_deepmind.txt"
+    }
+  }
+]
